@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Agney TP | Young Technology Enthusiast</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <h1>Agney TP</h1>
+    <p>Young Technology Enthusiast • Embedded Systems • AI</p>
+  </header>
+
+  <section class="card">
+    <h2>About Me</h2>
+    <p>
+      Hello, I’m <strong>Agney TP</strong>, a 13-year-old technology enthusiast with a deep interest in how things work at their core.
+      I enjoy building systems that combine electronics, programming, and logical thinking.
+      From embedded systems to artificial intelligence, I learn best by experimenting, building, and improving.
+    </p>
+    <p>
+      I strongly believe that technology is not just about writing code, but about solving real-world problems in a meaningful way.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>Skills & Technologies</h2>
+    <ul class="skills">
+      <li>C Programming</li>
+      <li>Embedded Systems</li>
+      <li>Arduino Development</li>
+      <li>ESP32 & ESP8266</li>
+      <li>Artificial Intelligence (Intermediate)</li>
+      <li>Basic Web Development</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Projects I’m Proud Of</h2>
+
+    <div class="project">
+      <h3>Self-Charging Electric Vehicle (Concept)</h3>
+      <p>
+        A conceptual project focused on energy regeneration, where a motor can act as a generator while the vehicle is in motion.
+        This project helped me understand motors, power flow, efficiency, and real-world engineering limitations.
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>Sea Cleaning Robot</h3>
+      <p>
+        A robotic concept designed to collect floating waste from water bodies.
+        The project combines environmental responsibility with robotics, sensors, and motor control.
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>AI-Based Career Suggestion Website</h3>
+      <p>
+        A web-based project that helps users explore suitable career paths based on interests.
+        This project introduced me to logical decision systems and applied artificial intelligence concepts.
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>Embedded Systems Projects</h3>
+      <p>
+        I have worked on multiple projects using Arduino, ESP32, and ESP8266, involving sensors, automation,
+        motor control, and real-time responses.
+      </p>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Learning Philosophy</h2>
+    <p>
+      I focus on understanding fundamentals rather than memorizing solutions.
+      I enjoy experimenting, making mistakes, and refining my designs.
+      My goal is to grow into an engineer who builds reliable, ethical, and impactful technology.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 Agney TP • Built with curiosity and consistency</p>
+  </footer>
+
+</body>
+</html>
