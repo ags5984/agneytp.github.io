@@ -3,118 +3,133 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Agney TP | Student & Embedded Systems Enthusiast</title>
-
-  <!-- Google Font -->
+  <title>Career Compass | Deep Career Assessment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-  <!-- CSS -->
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <header class="hero">
+    <div class="container">
+      <p class="eyebrow">Career Compass</p>
+      <h1>Decide your career path with age-based, deep personal assessment.</h1>
+      <p class="subtitle">
+        Answer a structured set of questions about your interests, strengths, personality,
+        lifestyle priorities, and preferred work style. Get a tailored shortlist of career directions.
+      </p>
+    </div>
+  </header>
 
-<header>
-  <h1>Agney TP</h1>
-  <p>Student • Embedded Systems • Robotics • Artificial Intelligence</p>
-</header>
+  <main class="container main-grid">
+    <section class="panel">
+      <h2>Assessment Form</h2>
+      <p class="section-note">All fields help make your recommendation more accurate.</p>
 
-<section>
-  <h2>About Me</h2>
-  <div class="card">
-    <p>
-      My name is <strong>Agney TP</strong>, and I am a 13-year-old student from Kerala with a strong passion
-      for technology and engineering. I enjoy understanding how systems work from the ground up — from
-      writing code to building electronic circuits.
-    </p>
-    <p>
-      I believe learning is most effective when ideas are turned into real projects. This mindset has helped
-      me grow my problem-solving skills and develop a deep interest in embedded systems, robotics, and
-      artificial intelligence.
-    </p>
-  </div>
-</section>
+      <form id="assessment-form">
+        <div class="grid two-col">
+          <label>
+            Full Name
+            <input type="text" name="name" required placeholder="Enter your name" />
+          </label>
 
-<section>
-  <h2>My Skills</h2>
-  <div class="card skills">
-    <span class="pill">C Programming</span>
-    <span class="pill">Python Programming</span>
-    <span class="pill">Embedded Systems</span>
-    <span class="pill">Arduino, ESP32 & ESP8266</span>
-    <span class="pill">Robotics & Electronics</span>
-    <span class="pill">Artificial Intelligence (Intermediate)</span>
-    <span class="pill">Problem Solving</span>
-  </div>
-</section>
+          <label>
+            Age
+            <input type="number" name="age" min="10" max="65" required placeholder="e.g. 16" />
+          </label>
 
-<section>
-  <h2>Projects I'm Proud Of</h2>
+          <label>
+            Education Level
+            <select name="education" required>
+              <option value="">Select</option>
+              <option>Middle School</option>
+              <option>High School</option>
+              <option>Higher Secondary</option>
+              <option>Undergraduate</option>
+              <option>Graduate</option>
+            </select>
+          </label>
 
-  <div class="card">
-    <h3>🔥 Fire Detection & Extinguishing Robot</h3>
-    <p>
-      An autonomous robot capable of detecting fire, navigating toward the source, and extinguishing it
-      using a water pump before resuming patrol.
-    </p>
-  </div>
+          <label>
+            Preferred Work Environment
+            <select name="environment" required>
+              <option value="">Select</option>
+              <option value="office">Office / Structured Team</option>
+              <option value="field">Field Work / Hands-on</option>
+              <option value="hybrid">Hybrid & Flexible</option>
+              <option value="remote">Remote / Independent</option>
+            </select>
+          </label>
+        </div>
 
-  <div class="card">
-    <h3>⚡ Self-Charging Electric Vehicle (Concept)</h3>
-    <p>
-      A conceptual project focused on regenerative energy generation using a motor-generator system to
-      improve vehicle efficiency.
-    </p>
-  </div>
+        <h3>Rate Yourself (1 = Low, 5 = High)</h3>
+        <div class="question-grid">
+          <label>Analytical thinking
+            <input type="range" name="analytical" min="1" max="5" value="3" />
+          </label>
+          <label>Creativity
+            <input type="range" name="creative" min="1" max="5" value="3" />
+          </label>
+          <label>Communication skills
+            <input type="range" name="communication" min="1" max="5" value="3" />
+          </label>
+          <label>Leadership & decision making
+            <input type="range" name="leadership" min="1" max="5" value="3" />
+          </label>
+          <label>Interest in technology
+            <input type="range" name="technology" min="1" max="5" value="3" />
+          </label>
+          <label>Helping people / empathy
+            <input type="range" name="service" min="1" max="5" value="3" />
+          </label>
+          <label>Business & money mindset
+            <input type="range" name="business" min="1" max="5" value="3" />
+          </label>
+          <label>Comfort with biology/health topics
+            <input type="range" name="health" min="1" max="5" value="3" />
+          </label>
+        </div>
 
-  <div class="card">
-    <h3>🌊 Sea Cleaning Robot</h3>
-    <p>
-      A robot designed to collect floating waste from water bodies, aiming to support environmental
-      protection through automation.
-    </p>
-  </div>
+        <h3>Deep Preference Check</h3>
+        <div class="grid two-col">
+          <label>
+            You prefer solving problems by...
+            <select name="problemStyle" required>
+              <option value="">Select</option>
+              <option value="data">Data, logic, and systems</option>
+              <option value="design">Design, stories, and ideas</option>
+              <option value="people">People, communication, and guidance</option>
+              <option value="operations">Execution, action, and operations</option>
+            </select>
+          </label>
 
-  <div class="card">
-    <h3>🧭 Career Suggestion Website</h3>
-    <p>
-      A website that helps students explore suitable career paths based on their interests and abilities.
-    </p>
-  </div>
+          <label>
+            What motivates you most?
+            <select name="motivation" required>
+              <option value="">Select</option>
+              <option value="impact">Making social impact</option>
+              <option value="income">High income potential</option>
+              <option value="innovation">Building new things</option>
+              <option value="stability">Job stability and structure</option>
+            </select>
+          </label>
+        </div>
 
-  <div class="card">
-    <h3>🧑‍🔧 Arduino & Embedded Projects</h3>
-    <p>
-      Multiple hands-on projects using Arduino, ESP32, and ESP8266 involving sensors, motors,
-      displays, and communication modules.
-    </p>
-  </div>
-</section>
+        <button type="submit">Generate My Career Report</button>
+      </form>
+    </section>
 
-<section>
-  <h2>Achievements & Awards</h2>
-  <div class="card">
-    <ul>
-      <li>🥉 3rd Prize – STOGO Regional Fest</li>
-      <li>🥇 1st Prize – Science Exhibition (School Level)</li>
-      <li>🥇 1st Prize – BVN Science Exhibition (District Level)</li>
-    </ul>
-  </div>
-</section>
+    <section class="panel result-panel" id="result-panel">
+      <h2>Your Career Report</h2>
+      <p class="muted">Submit the form to view personalized recommendations.</p>
+      <div id="result-content"></div>
+    </section>
+  </main>
 
-<section>
-  <h2>My Interests</h2>
-  <div class="card interests">
-    <span class="pill">Robotics 🤖</span>
-    <span class="pill">Artificial Intelligence 🧠</span>
-    <span class="pill">Electric Vehicles ⚡</span>
-    <span class="pill">Visual Effects 🎬</span>
-    <span class="pill">Future Technology 🚀</span>
-  </div>
-</section>
+  <footer>
+    <p>Built for students and career explorers. Use this as guidance and discuss with mentors for final decisions.</p>
+  </footer>
 
-<footer>
-  <p><strong>Agney TP</strong> — Building strong foundations early with curiosity and discipline.</p>
-</footer>
-
+  <script src="script.js"></script>
 </body>
 </html>
